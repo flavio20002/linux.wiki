@@ -1,5 +1,6 @@
 This guide, explains how to apply a MacOs theme to Gnome 40.
 
+* Launch the following commands:
 ```bash
 git clone https://github.com/vinceliuice/WhiteSur-gtk-theme.git
 cd WhiteSur-gtk-theme
@@ -15,7 +16,10 @@ paru -S gnome-shell-extension-dash-to-dock-gnome41-git
 ./tweaks.sh -d
 ```
 
-Download wallpapers from https://github.com/vinceliuice/WhiteSur-wallpapers and copy them into ~/WhiteSur-gtk-theme
+* Download wallpapers from https://github.com/vinceliuice/WhiteSur-wallpapers and copy them into ~/WhiteSur-gtk-theme
+
+* Set the wallpaper
+* Launch the following commands:
 
 ```bash
 sudo ./tweaks.sh -g -b my picture.png
@@ -26,7 +30,6 @@ gnome-tweaks
 
 * Under Appearance, change Application theme and Icons theme.
 * Under Window Titlebars, move placement to left and enable all the three buttons
-
-Perform a logout and a login
+* Perform a logout and a login
 
 
