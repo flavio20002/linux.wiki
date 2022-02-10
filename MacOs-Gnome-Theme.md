@@ -32,4 +32,19 @@ gnome-tweaks
 * Under Window Titlebars, move placement to left and enable all the three buttons
 * Perform a logout and a login
 
+* Launch the following commands:
+
+```bash
+paru -S gnome-shell-extension-just-perfection-desktop-git
+```
+* Perform a logout and a login
+* Open **Extensions** App
+* Enable Just Perfection
+  * Disable Search
+  * Change Startup Status do Desktop
+* Enable Dash to Dock
+  * Edit auto hide, remove push to show and apply in full screen mode
+
+
+
 
