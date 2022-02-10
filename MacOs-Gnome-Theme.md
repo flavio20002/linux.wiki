@@ -1,3 +1,5 @@
+This guide, explains how to apply a MacOs theme to Gnome 40.
+
 ```bash
 git clone https://github.com/vinceliuice/WhiteSur-gtk-theme.git
 cd WhiteSur-gtk-theme
