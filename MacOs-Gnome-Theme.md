@@ -1,0 +1,26 @@
+```bash
+git clone https://github.com/vinceliuice/WhiteSur-gtk-theme.git
+cd WhiteSur-gtk-theme
+# Install theme
+./install.sh -c dark -c light
+# Install theme accent
+./install.sh -t all
+# Others
+./install.sh -s 220
+./install.sh -N mojave
+./tweaks.sh -f -e
+paru -S gnome-shell-extension-dash-to-dock-gnome41-git
+./tweaks.sh -d
+```
+
+Download wallpapers from https://github.com/vinceliuice/WhiteSur-wallpapers and copy them into ~/WhiteSur-gtk-theme
+
+```bash
+sudo ./tweaks.sh -g -b my picture.png
+paru -S whitesur-icon-theme-git
+paru -S extra/gnome-tweaks
+gnome-tweaks
+```
+
+* Under Appearance, change Application theme and Icons theme.
+* Under Window Titlebars, move placement to left and enable all the three buttons
