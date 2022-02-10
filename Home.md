@@ -1,3 +1,3 @@
 Welcome to my Arch Wiki!
 
-* [Install](/install)
+* [Install](install)
