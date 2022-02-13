@@ -31,8 +31,6 @@ Launch Network manager and Wifi
 ```bash
 sudo systemctl enable NetworkManager
 sudo systemctl start NetworkManager
-sudo systemctl enable iwd
-sudo systemctl start iwd
 ```
 
 Change resolution on GDM if needed
