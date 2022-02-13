@@ -33,6 +33,14 @@ sudo systemctl enable NetworkManager
 sudo systemctl start NetworkManager
 ```
 
+Install Paru:
+
+```bash
+sudo pacman -S --needed base-devel
+git clone https://aur.archlinux.org/paru.git
+cd paru
+makepkg -si
+```
 Change resolution on GDM if needed
 
 ```bash
