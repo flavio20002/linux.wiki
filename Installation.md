@@ -36,6 +36,7 @@ sudo systemctl start NetworkManager
 Install Paru:
 
 ```bash
+sudo pacman -S git
 sudo pacman -S --needed base-devel
 git clone https://aur.archlinux.org/paru.git
 cd paru
