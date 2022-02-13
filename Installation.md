@@ -83,8 +83,10 @@ EndSection
 
 Edit the files:
 
+```bash
 sudo nano /usr/share/gdm/greeter/autostart/optimus.desktop
 sudo nano /etc/xdg/autostart/optimus.desktop
+```
 
 Add the following content:
 
