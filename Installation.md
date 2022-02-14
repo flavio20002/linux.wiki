@@ -50,7 +50,7 @@ makepkg -si
 ```bash
 locale
 sudo nano /etc/locale.gen # Decomment the row
-sudo locale-gen
+
 sudo localectl set-locale LANG=it_IT.UTF-8
 ```
 
