@@ -35,7 +35,7 @@ archinstall
 * add networkmanager as a package to install
 * select Network Manager
 
-Install Paru:
+# Install Paru:
 
 ```bash
 sudo pacman -S git
@@ -43,6 +43,15 @@ sudo pacman -S --needed base-devel
 git clone https://aur.archlinux.org/paru.git
 cd paru
 makepkg -si
+```
+
+# Generate Locale
+
+```bash
+locale
+sudo nano /etc/locale.gen # Decomment the row
+sudo locale-gen
+sudo localectl set-locale LANG=it_IT.UTF-8
 ```
 
 # Configure Nvidia card:
