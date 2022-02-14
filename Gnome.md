@@ -1,4 +1,11 @@
-This guide, explains how to apply a MacOs theme to Gnome 40.
+Change resolution on GDM if needed
+
+```bash
+sudo cp ~/.config/monitors.xml /var/lib/gdm/.config/
+sudo chown gdm:gdm /var/lib/gdm/.config/monitors.xml
+```
+
+# MacOs Theme
 
 * Launch the following commands:
 ```bash
