@@ -79,8 +79,4 @@ Add the following content:
 startup_mode=nvidia
 ```
 
-Reboot and check if enabled:
-
-```bash
-glxinfo | grep NVIDIA
-```
+Reboot
