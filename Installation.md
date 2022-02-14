@@ -106,10 +106,3 @@ Reboot and check if enabled:
 ```bash
 glxinfo | grep NVIDIA
 ```
-
-Change resolution on GDM if needed
-
-```bash
-sudo cp ~/.config/monitors.xml /var/lib/gdm/.config/
-sudo chown gdm:gdm /var/lib/gdm/.config/monitors.xml
-```
