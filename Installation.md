@@ -64,7 +64,7 @@ lspci -k | grep -A 2 -E "(VGA|3D)"
 Install Nvidia drivers
 
 ```bash
-paru -S nvidia-470xx-dkms mesa-utils linux-headers
+paru -S linux-headers nvidia-470xx-dkms xorg-xrandr
 ```
 Edit config file:
 
