@@ -35,13 +35,6 @@ archinstall
 * add networkmanager as a package to install
 * select Network Manager
 
-Launch Network manager and Wifi
-
-```bash
-sudo systemctl enable NetworkManager
-sudo systemctl start NetworkManager
-```
-
 Install Paru:
 
 ```bash
