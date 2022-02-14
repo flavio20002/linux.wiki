@@ -22,9 +22,18 @@ Launch:
 ```bash
 archinstall
 ```
-
-* linux-zen kernel
-* add networkmanager and firefox as a package to install
+* select it as keyboard language
+* select Italy
+* select the disk where to install
+* select wipe all
+* select btrfs
+* select no encryption
+* select no Grup
+* select swap
+* type hostname
+* linux kernel
+* add networkmanager as a package to install
+* select Network Manager
 
 Launch Network manager and Wifi
 
