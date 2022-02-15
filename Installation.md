@@ -66,17 +66,10 @@ Install Nvidia drivers
 ```bash
 paru -S linux-headers nvidia-470xx-dkms optimus-manager 
 ```
-Edit config file:
+Open Optimus Manager and set:
 
-```bash
-sudo nano /etc/optimus-manager/optimus-manager.con
-```
+* pci_remove -> yes
+* startup_mode -> nvidia
 
-Add the following content:
-
-```
-[optimus]
-startup_mode=nvidia
-```
 
 Reboot
