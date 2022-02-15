@@ -71,5 +71,22 @@ Open Optimus Manager and set:
 * pci_remove -> yes
 * startup_mode -> nvidia
 
-
 Reboot
+
+# Tools
+
+## Node Js
+
+Run:
+
+```bash
+paru -S nvm
+echo "source /usr/share/nvm/init-nvm.sh" >> ~/.bashrc
+```
+
+Restart shell and run:
+
+```bash
+nvm install --lts
+```
+
