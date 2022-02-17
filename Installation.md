@@ -75,6 +75,12 @@ Reboot
 
 # Tools
 
+## Configure Fstrim for SSD
+
+```bash
+sudo systemctl enable fstrim.timer
+```
+
 ## Node Js
 
 Run:
