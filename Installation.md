@@ -32,7 +32,6 @@ archinstall
 * select swap
 * type hostname
 * linux kernel
-* add networkmanager as a package to install
 * select Network Manager
 
 # Install Paru:
