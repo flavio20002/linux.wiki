@@ -1,4 +1,6 @@
-This guide helps to install Arch
+This guide helps to install Arch:
+
+# Arch Installation from Usb installer
 
 Installation:
 
