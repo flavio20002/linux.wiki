@@ -35,6 +35,7 @@ archinstall
 * type hostname
 * linux kernel
 * select Network Manager
+* choose Europe/Rome
 
 # Install Paru:
 
