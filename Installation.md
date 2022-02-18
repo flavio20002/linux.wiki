@@ -62,19 +62,21 @@ sudo localectl set-locale LANG=it_IT.UTF-8
 Get information about graphical cards:
 
 ```bash
+pacman -S mesa-utils
 lspci -k | grep -A 2 -E "(VGA|3D)"
 ```
-Install Nvidia drivers
+
+Check Intel is active:
 
 ```bash
-paru -S linux-headers nvidia-470xx-dkms optimus-manager 
+glxinfo | grep "OpenGL renderer"
 ```
-Open Optimus Manager and set:
 
-* pci_remove -> yes
-* startup_mode -> nvidia
+Check Nvidia is active:
 
-Reboot
+```bash
+glxinfo | grep NVIDIA
+```
 
 # Tools
 
