@@ -100,20 +100,3 @@ Restart shell and run:
 ```bash
 nvm install --lts
 ```
-
-## Wine
-Enable multilib repository by decommenting the rows in:
-
-```bash
-sudo nano /etc/pacman.conf
-```
-
-```bash
-[multilib]
-Include = /etc/pacman.d/mirrorlist
-```
-Install:
-
-```bash
-paru -S playonlinux
-```
