@@ -28,7 +28,7 @@ archinstall
 * select Italy
 * select the disk where to install
 * select wipe all
-* select btrfs
+* select ext4
 * select no encryption
 * select no Grup
 * select swap
