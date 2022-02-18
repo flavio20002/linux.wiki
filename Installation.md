@@ -75,7 +75,7 @@ glxinfo | grep "OpenGL renderer"
 Check Nvidia is active:
 
 ```bash
-glxinfo | grep NVIDIA
+DRI_PRIME=1 glxinfo | grep "OpenGL renderer"
 ```
 
 # Tools
