@@ -34,6 +34,7 @@ archinstall
 * select swap
 * type hostname
 * linux kernel
+* choose Open Source Drivers
 * select Network Manager
 * choose Europe/Rome
 
