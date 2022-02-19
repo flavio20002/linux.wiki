@@ -11,3 +11,22 @@ paru -c
 rm -rf ~/.cache/*
 sudo journalctl --vacuum-size=50M
 ```
+
+# Useful commands:
+
+List all the disks:
+
+```bash
+lsblk
+```
+Free space:
+
+```bash
+df -h
+```
+
+Free memory:
+
+```bash
+free -h
+```
