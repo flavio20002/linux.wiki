@@ -89,7 +89,7 @@ sudo systemctl enable fstrim.timer
 ## Others
 
 ```bash
-paru -S timeshift
+paru -S timeshift gparted
 ```
 
 ## Node Js
