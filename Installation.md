@@ -86,22 +86,10 @@ DRI_PRIME=1 glxinfo | grep "OpenGL renderer"
 sudo systemctl enable fstrim.timer
 ```
 
-## Wine
-
-Run and decomment multilib repository:
-```bash
-sudo nano /etc/pacman.conf
-```
-```bash
-[multilib]
-Include = /etc/pacman.d/mirrorlist
-```
-
-Finallly launch:
+## Others
 
 ```bash
-paru
-paru -S wine
+paru -S timeshift
 ```
 
 ## Node Js
