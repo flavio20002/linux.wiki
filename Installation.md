@@ -89,7 +89,7 @@ sudo systemctl enable fstrim.timer
 ## Others
 
 ```bash
-paru -S timeshift-bin gparted onlyoffice-bin code flutter android-studio keeweb foxitreader evolution
+paru -S timeshift gparted onlyoffice-bin code flutter android-studio keeweb foxitreader evolution
 ```
 
 ## Node Js
