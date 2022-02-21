@@ -62,7 +62,7 @@ sudo localectl set-locale LANG=it_IT.UTF-8
 Get information about graphical cards:
 
 ```bash
-pacman -S mesa-utils
+paru -S mesa-utils
 lspci -k | grep -A 2 -E "(VGA|3D)"
 ```
 
