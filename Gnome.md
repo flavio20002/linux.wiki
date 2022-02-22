@@ -1,4 +1,6 @@
-Change resolution on GDM if needed
+# Resolution
+
+Apply Gnome resolution also to GDM-
 
 ```bash
 sudo cp ~/.config/monitors.xml /var/lib/gdm/.config/
