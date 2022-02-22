@@ -62,7 +62,16 @@ sudo localectl set-locale LANG=it_IT.UTF-8
 # Install packages
 
 ```bash
-paru -S timeshift gparted onlyoffice-bin code flutter android-studio keeweb-desktop-bin foxitreader evolution mesa-utils
+paru -S timeshift \
+    gparted \
+    onlyoffice-bin \
+    code \
+    flutter \
+    android-studio \
+    keeweb-desktop-bin \
+    foxitreader \
+    evolution \
+    mesa-utils
 ```
 
 # Configure Nvidia card:
