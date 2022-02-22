@@ -71,7 +71,7 @@ Get information about graphical cards:
 lspci -k | grep -A 2 -E "(VGA|3D)"
 ```
 
-# See which card is active:
+## See which card is active:
 
 ```bash
 glxinfo | grep "OpenGL renderer"
