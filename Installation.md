@@ -57,12 +57,17 @@ sudo locale-gen
 sudo localectl set-locale LANG=it_IT.UTF-8
 ```
 
+## Install packages
+
+```bash
+paru -S timeshift gparted onlyoffice-bin code flutter android-studio keeweb foxitreader evolution mesa-utils
+```
+
 # Configure Nvidia card:
 
 Get information about graphical cards:
 
 ```bash
-paru -S mesa-utils
 lspci -k | grep -A 2 -E "(VGA|3D)"
 ```
 
@@ -84,12 +89,6 @@ DRI_PRIME=1 glxinfo | grep "OpenGL renderer"
 
 ```bash
 sudo systemctl enable fstrim.timer
-```
-
-## Others
-
-```bash
-paru -S timeshift gparted onlyoffice-bin code flutter android-studio keeweb foxitreader evolution
 ```
 
 ## Node Js
