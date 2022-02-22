@@ -71,6 +71,18 @@ Get information about graphical cards:
 lspci -k | grep -A 2 -E "(VGA|3D)"
 ```
 
+# See which card is active:
+
+```bash
+glxinfo | grep "OpenGL renderer"
+```
+
+## Proprietary drivers
+
+```bash
+paru -S linux-headers vidia-470xx-dkms
+```
+
 Check Intel is active:
 
 ```bash
