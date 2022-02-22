@@ -2,7 +2,8 @@
 
 * Change touchpad scrolling behavior
 * Enable touchpad tap to click
-* Disable suspend on lid close from gnome-tweaks
+* Disable suspend on lid close from gnome-tweaks (General)
+* Disable activity overview hot corner from gnome-tweaks (Top Bar)
 
 # Resolution
 
