@@ -77,7 +77,8 @@ paru -S timeshift \
     keeweb-desktop-bin \
     foxitreader \
     evolution \
-    mesa-utils
+    mesa-utils \
+    google-chrome
 ```
 
 # Configure Nvidia card:
