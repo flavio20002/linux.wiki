@@ -71,7 +71,7 @@ paru -R epiphany
 paru -S timeshift \
     gparted \
     onlyoffice-bin \
-    code \
+    visual-studio-code-bin \
     flutter \
     android-studio \
     keeweb-desktop-bin \
