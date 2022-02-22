@@ -27,7 +27,9 @@ archinstall
 * select it as keyboard language
 * select Italy
 * select the disk where to install
-* select wipe all
+* custom partiton
+  * /boot 5MB, 513MB fat32
+  * / 518MB, 100% ext4
 * select ext4
 * select no encryption
 * select no Grup
