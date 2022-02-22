@@ -1,3 +1,9 @@
+# Settings
+
+* Change touchpad scrolling behavior
+* Enable touchpad tap to click
+* Disable suspend on lid close from gnome-tweaks
+
 # Resolution
 
 Apply Gnome resolution also to GDM.
