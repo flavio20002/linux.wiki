@@ -62,7 +62,7 @@ sudo localectl set-locale LANG=it_IT.UTF-8
 # Clean system
 
 ```bash
-paru -R epiphany
+paru -R epiphany cheese
 ```
 
 # Install packages
@@ -78,7 +78,8 @@ paru -S timeshift \
     foxitreader \
     evolution \
     mesa-utils \
-    google-chrome
+    google-chrome \
+    guvcview
 ```
 
 # Configure Nvidia card:
