@@ -57,7 +57,7 @@ sudo locale-gen
 sudo localectl set-locale LANG=it_IT.UTF-8
 ```
 
-## Install packages
+# Install packages
 
 ```bash
 paru -S timeshift gparted onlyoffice-bin code flutter android-studio keeweb foxitreader evolution mesa-utils
