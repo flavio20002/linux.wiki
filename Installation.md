@@ -135,3 +135,10 @@ Restart shell and run:
 ```bash
 nvm install --lts
 ```
+
+## Ventoy
+
+```bash
+paru -S ventoy-bin
+/opt/ventoy/VentoyGUI.x86_64
+```
