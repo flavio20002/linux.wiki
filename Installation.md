@@ -81,18 +81,18 @@ glxinfo | grep "OpenGL renderer"
 
 ```bash
 paru -S linux-headers vidia-470xx-dkms
+paru -S envycontrol
 ```
-
-Check Intel is active:
+Switch to nvidia:
 
 ```bash
-glxinfo | grep "OpenGL renderer"
+sudo envycontrol --switch nvidia
 ```
 
-Check Nvidia is active:
+Switch to intel:
 
 ```bash
-DRI_PRIME=1 glxinfo | grep "OpenGL renderer"
+sudo envycontrol --switch integrated
 ```
 
 # Tools
