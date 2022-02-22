@@ -45,7 +45,7 @@ archinstall
 ```bash
 sudo pacman -S git
 sudo pacman -S --needed base-devel
-git clone https://aur.archlinux.org/paru.git
+git clone https://aur.archlinux.org/paru-bin.git
 cd paru
 makepkg -si
 ```
