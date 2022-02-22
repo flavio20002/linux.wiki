@@ -59,6 +59,12 @@ sudo locale-gen
 sudo localectl set-locale LANG=it_IT.UTF-8
 ```
 
+# Clean system
+
+```bash
+paru -R epiphany
+```
+
 # Install packages
 
 ```bash
