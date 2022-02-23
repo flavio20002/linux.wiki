@@ -82,7 +82,8 @@ paru -S timeshift \
     guvcview \
     udacity \
     shotcut \
-    rawtherapee
+    rawtherapee \
+    gitkraken
 ```
 
 # Configure Nvidia card:
