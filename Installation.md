@@ -103,7 +103,7 @@ glxinfo | grep "OpenGL renderer"
 ## Proprietary drivers
 
 ```bash
-paru -S linux-headers vidia-470xx-dkms
+paru -S linux-headers nvidia-470xx-dkms
 paru -S envycontrol
 ```
 Switch to nvidia:
@@ -143,7 +143,7 @@ nvm install --lts
 
 ## Python
 
-``bash
+```bash
 paru -S pyenv
 echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.bashrc
 echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bashrc
