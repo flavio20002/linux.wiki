@@ -146,3 +146,12 @@ nvm install --lts
 paru -S ventoy-bin
 /opt/ventoy/VentoyGUI.x86_64
 ```
+# Workarounds
+
+## Vlc
+
+```bash
+sudo nano /usr/share/applications/audacity.desktop
+```
+
+Add GDK_BACKEND=x11 in exec before audacity
