@@ -79,7 +79,10 @@ paru -S timeshift \
     evolution \
     mesa-utils \
     google-chrome \
-    guvcview
+    guvcview \
+    udacity \
+    shotcut \
+    rawtherapee
 ```
 
 # Configure Nvidia card:
