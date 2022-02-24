@@ -170,6 +170,16 @@ pyenv local 3.10.1
 paru -S ventoy-bin
 /opt/ventoy/VentoyGUI.x86_64
 ```
+
+## Steam
+Decomment multilib repository and install:
+
+```bash
+/etc/pacman.conf
+paru 
+paru -S steam
+```
+
 # Workarounds
 
 ## Vlc
@@ -179,3 +189,11 @@ sudo nano /usr/share/applications/audacity.desktop
 ```
 
 Add GDK_BACKEND=x11 in exec before audacity
+
+## Torchlight
+
+Right click and add in launch options:
+
+```bash
+LD_PRELOAD=/usr/lib/libfreetype.so.6 %command%
+```
