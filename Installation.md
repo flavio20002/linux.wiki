@@ -137,6 +137,12 @@ sudo envycontrol --switch integrated
 sudo systemctl enable fstrim.timer
 ```
 
+## Enable Bluetoooth:
+
+```bash
+sudo systemctl enable bluetooth.service
+```
+
 ## Node Js
 
 Run:
