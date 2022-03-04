@@ -83,7 +83,9 @@ paru -S timeshift \
     udacity \
     shotcut \
     rawtherapee \
-    gitkraken
+    gitkraken \
+    youtube-dl
+
 ```
 
 # Configure Nvidia card:
