@@ -188,6 +188,17 @@ paru
 paru -S steam
 ```
 
+## Docker
+
+
+```bash
+paru -S docker
+sudo usermod -aG docker $(whoami)
+sudo systemctl start docker.service
+sudo systemctl enable docker.service
+```
+
+
 # Workarounds
 
 ## Vlc
