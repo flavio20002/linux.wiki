@@ -84,7 +84,7 @@ paru -S timeshift \
     shotcut \
     rawtherapee \
     gitkraken \
-    youtube-dl
+    yt-dlp
 
 ```
 
