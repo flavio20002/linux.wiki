@@ -37,3 +37,11 @@ Logs:
 journalctl -u bluetooth
 sudo dmesg | grep 'Bluetooth'
 ```
+
+Screenshots:
+
+* print (full screen)
+* shift + print (select area)
+* alt + print (window)
+
+Press ctrl to save in clipboard instead saving the file
