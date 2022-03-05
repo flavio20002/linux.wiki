@@ -139,10 +139,22 @@ sudo envycontrol --switch integrated
 sudo systemctl enable fstrim.timer
 ```
 
-## Enable Bluetoooth:
+## Bluetoooth:
+
+Enable bluetooth service:
 
 ```bash
 sudo systemctl enable bluetooth.service
+```
+
+Disable suspend on idle:
+
+```bash
+sudo nano /etc/pulse/default.pa
+```
+
+```bash
+#load-module module-suspend-on-idle
 ```
 
 ## Node Js
