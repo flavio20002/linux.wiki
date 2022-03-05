@@ -30,3 +30,10 @@ Free memory:
 ```bash
 free -h
 ```
+
+Logs:
+
+```bash
+journalctl -u bluetooth
+sudo dmesg | grep 'Bluetooth'
+```
