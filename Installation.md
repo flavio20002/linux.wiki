@@ -131,14 +131,6 @@ Switch to intel:
 sudo envycontrol --switch integrated
 ```
 
-# Tools
-
-## Configure Fstrim for SSD
-
-```bash
-sudo systemctl enable fstrim.timer
-```
-
 ## Bluetoooth:
 
 Enable bluetooth service:
@@ -155,6 +147,14 @@ sudo nano /etc/pulse/default.pa
 
 ```bash
 #load-module module-suspend-on-idle
+```
+
+# Tools
+
+## Configure Fstrim for SSD
+
+```bash
+sudo systemctl enable fstrim.timer
 ```
 
 ## Node Js
