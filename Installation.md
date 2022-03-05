@@ -131,7 +131,7 @@ Switch to intel:
 sudo envycontrol --switch integrated
 ```
 
-## Bluetoooth:
+# Bluetoooth:
 
 Enable bluetooth service:
 
