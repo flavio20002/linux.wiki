@@ -187,7 +187,7 @@ pyenv local 3.10.1
 Use pipenv:
 
 ```bash
-pip install --user pipenv
+pip install pipenv
 pipenv install package1 package2 ...
 pipenv install
 ```
