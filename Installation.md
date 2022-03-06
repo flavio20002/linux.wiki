@@ -149,6 +149,13 @@ sudo nano /etc/pulse/default.pa
 #load-module module-suspend-on-idle
 ```
 
+Restart bluetooth:
+
+```bash
+sudo rmmod btusb
+sudo modprobe btusb
+```
+
 # Tools
 
 ## Configure Fstrim for SSD
