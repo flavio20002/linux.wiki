@@ -176,19 +176,12 @@ nvm install --lts
 
 ```bash
 paru -S python-pip
-paru -S pyenv
-echo 'export PYENV_ROOT="$HOME/.pyenv"' >> ~/.bashrc
-echo 'export PATH="$PYENV_ROOT/bin:$PATH"' >> ~/.bashrc
-echo 'export PATH="$PYENV_ROOT/shims:$PATH"' >> ~/.bashrc
-echo -e 'if command -v pyenv 1>/dev/null 2>&1; then\n eval "$(pyenv init -)"\nfi' >> ~/.bashrc
-pyenv install 3.10.1
-pyenv local 3.10.1
 ```
 
 Use pipenv:
 
 ```bash
-pip install pipenv
+sudo pip install pipenv
 pipenv install package1 package2 ...
 pipenv install
 ```
