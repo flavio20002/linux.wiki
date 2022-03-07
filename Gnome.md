@@ -55,12 +55,10 @@ gnome-tweaks
 * Under Appearance, change Application theme and Icons theme.
 * Under Window Titlebars, move placement to left and enable all the three buttons
 * Perform a logout and a login
-
-* Perform a logout and a login
 * Open **Extensions** App
 * Enable Just Perfection
   * Disable Search
-  * Change Startup Status do Desktop
+  * Change Startup Status to Desktop
 * Enable Dash to Dock
   * Edit auto hide
   * Remove push to show and apply in full screen mode.
