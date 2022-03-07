@@ -84,7 +84,8 @@ paru -S timeshift \
     shotcut \
     rawtherapee \
     gitkraken \
-    yt-dlp
+    yt-dlp \
+    geda-gaf
 
 ```
 
