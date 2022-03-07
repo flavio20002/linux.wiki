@@ -14,6 +14,12 @@ sudo -u gdm dbus-launch gsettings set org.gnome.settings-daemon.plugins.power sl
 sudo -u gdm dbus-launch gsettings set org.gnome.settings-daemon.plugins.power sleep-inactive-battery-type 'nothing'
 ```
 
+Order Apps by name:
+
+```bash
+gsettings set org.gnome.shell app-picker-layout "[]"
+```
+
 # Resolution
 
 Apply Gnome resolution also to GDM.
