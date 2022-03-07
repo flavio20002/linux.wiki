@@ -221,6 +221,14 @@ sudo systemctl enable docker.service
 
 # Workarounds
 
+## Flutter
+
+Add grant to flutter installed from Aur:
+
+```bash
+sudo chown -R $USER /opt/flutter
+```
+
 ## Vlc
 
 ```bash
