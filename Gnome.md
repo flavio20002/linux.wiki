@@ -59,7 +59,7 @@ gnome-tweaks
 ```
 
 * Under Appearance, change Application theme and Icons theme.
-* Under Window Titlebars, move placement to left and enable all the three buttons
+* Under Window Titlebars, move placement to right and enable all the three buttons
 * Perform a logout and a login
 * Open **Extensions** App
 * Enable Just Perfection
