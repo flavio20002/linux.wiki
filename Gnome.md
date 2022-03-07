@@ -64,6 +64,6 @@ gnome-tweaks
   * Remove push to show and apply in full screen mode.
   * Move application button beginning
   * Icon Size 64
-* Enable User Themes (White-Sur Dark)
+* Enable User Themes (White-Sur)
 
 
