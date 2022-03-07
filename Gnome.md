@@ -62,8 +62,10 @@ gnome-tweaks
   * Disable Search
   * Change Startup Status do Desktop
 * Enable Dash to Dock
-  * Edit auto hide, remove push to show and apply in full screen mode.
+  * Edit auto hide
+  * Remove push to show and apply in full screen mode.
   * Move application button beginning
+  * Icon Size 64
 * Enable User Themes (White-Sur Dark)
 
 
