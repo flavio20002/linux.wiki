@@ -36,15 +36,10 @@ paru -S gnome-shell-extension-dash-to-dock \
 ```bash
 git clone https://github.com/vinceliuice/WhiteSur-gtk-theme.git
 cd WhiteSur-gtk-theme
-# Install theme
-./install.sh -c dark -c light
-# Install theme accent
-./install.sh -t all
-# Others
-./install.sh -s 220
-./install.sh -N mojave
-./tweaks.sh -f -e
-./tweaks.sh -d
+./install.sh -c light # Install theme
+./install.sh -s 220 # Nautilus
+./install.sh -N mojave # Nautilus
+./tweaks.sh -d # Dash to Dock
 ```
 
 * Download wallpapers from https://github.com/vinceliuice/WhiteSur-wallpapers and copy them into ~/WhiteSur-gtk-theme
