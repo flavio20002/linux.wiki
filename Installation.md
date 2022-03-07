@@ -142,8 +142,8 @@ sudo systemctl enable bluetooth.service
 Disable suspend on idle:
 
 ```bash
-cp /etc/pulse/default.pa ~/.config/pulse/default.pa
-nano ~/.config/pulse/default.pa
+sed -i '/^load-module module-suspend-on-idle$/s/^/#/' /etc/pulse/default.pa
+cat /etc/pulse/default.pa | grep suspend-on-idle
 ```
 Decomment the following line:
 
