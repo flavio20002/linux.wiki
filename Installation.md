@@ -190,7 +190,6 @@ pipenv install package1 package2 ...
 pipenv install
 ```
 
-
 ## Ventoy
 
 ```bash
@@ -209,7 +208,6 @@ paru -S steam
 
 ## Docker
 
-
 ```bash
 paru -S docker
 sudo usermod -aG docker $(whoami)
@@ -225,7 +223,12 @@ sudo chown -R $USER /opt/flutter
 flutter config --enable-linux-desktop
 ```
 
+## SSH
+Create id_rsa in ~/.ssh
 
+```bash
+chmod 600 ~/.ssh/id_rsa
+```
 
 # Workarounds
 
