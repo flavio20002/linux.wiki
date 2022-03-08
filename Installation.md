@@ -72,7 +72,6 @@ paru -S timeshift \
     gparted \
     onlyoffice-bin \
     visual-studio-code-bin \
-    flutter \
     android-studio \
     keeweb-desktop-bin \
     foxitreader \
@@ -218,16 +217,17 @@ sudo systemctl start docker.service
 sudo systemctl enable docker.service
 ```
 
-
-# Workarounds
-
 ## Flutter
 
-Add grant to flutter installed from Aur:
-
 ```bash
+paru -S flutter cmake ninja clang
 sudo chown -R $USER /opt/flutter
+flutter config --enable-linux-desktop
 ```
+
+
+
+# Workarounds
 
 ## Vlc
 
