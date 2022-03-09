@@ -209,7 +209,7 @@ paru -S steam
 ## Docker
 
 ```bash
-paru -S docker
+paru -S docker docker-compose
 sudo usermod -aG docker $(whoami)
 sudo systemctl start docker.service
 sudo systemctl enable docker.service
