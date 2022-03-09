@@ -8,6 +8,7 @@ Clean the system:
 
 ```bash
 paru -c
+paru -Scc
 rm -rf ~/.cache/*
 sudo journalctl --vacuum-size=50M
 ```
