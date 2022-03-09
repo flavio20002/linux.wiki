@@ -85,7 +85,8 @@ paru -S timeshift \
     gitkraken \
     yt-dlp \
     geda-gaf \
-    dialog
+    dialog \
+    dropbox
 
 ```
 
