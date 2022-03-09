@@ -86,7 +86,8 @@ paru -S timeshift \
     yt-dlp \
     geda-gaf \
     dialog \
-    dropbox
+    dropbox \
+    baobab
 
 ```
 
