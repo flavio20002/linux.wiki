@@ -36,7 +36,8 @@ sudo chown gdm:gdm /var/lib/gdm/.config/monitors.xml
 ```bash
 paru -S gnome-shell-extension-dash-to-dock \
         whitesur-icon-theme-git \
-        gnome-shell-extension-just-perfection-desktop-git
+        gnome-shell-extension-just-perfection-desktop-git \
+        gnome-shell-extension-appindicator
 ```
 
 ```bash
@@ -71,5 +72,5 @@ gnome-tweaks
   * Move application button beginning
   * Icon Size 64
 * Enable User Themes (White-Sur)
-
+* Enable App Indicator
 
