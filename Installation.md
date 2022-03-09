@@ -164,6 +164,21 @@ sudo modprobe btusb
 sudo systemctl enable fstrim.timer
 ```
 
+## Dropbox
+
+Autostart
+
+```bash
+systemctl --user enable dropbox
+mkdir ~/.config/systemd/user/dropbox.service.d
+nano ~/.config/systemd/user/dropbox.service.d/override.conf
+```
+
+```bash
+[Service]
+Environment=DISPLAY=:0
+```
+
 ## Node Js
 
 Run:
