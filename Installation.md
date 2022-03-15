@@ -62,7 +62,7 @@ sudo localectl set-locale LANG=it_IT.UTF-8
 # Clean system
 
 ```bash
-paru -R epiphany cheese
+paru -R epiphany cheese totem
 ```
 
 # Install packages
@@ -87,7 +87,8 @@ paru -S timeshift \
     geda-gaf \
     dialog \
     dropbox \
-    baobab
+    baobab \
+    vlc
 
 ```
 
