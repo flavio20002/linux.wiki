@@ -67,6 +67,8 @@ paru -R epiphany cheese totem
 
 # Install packages
 
+Base:
+
 ```bash
 paru -S timeshift \
     gparted \
@@ -79,20 +81,25 @@ paru -S timeshift \
     mesa-utils \
     google-chrome \
     guvcview \
-    udacity \
-    shotcut \
-    rawtherapee \
     gitkraken \
     yt-dlp \
     geda-gaf \
     dialog \
     dropbox \
     baobab \
-    vlc \
     grsync \
+```
+
+Multimedia:
+
+```bash
+paru -S timeshift \
+    audacity \
+    shotcut \
+    rawtherapee \
+    vlc \
     gimp \
     handbrake
-
 ```
 
 # Configure Nvidia card:
