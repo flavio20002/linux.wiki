@@ -88,7 +88,10 @@ paru -S timeshift \
     dialog \
     dropbox \
     baobab \
-    vlc
+    vlc \
+    grsync \
+    gimp \
+    handbrake
 
 ```
 
