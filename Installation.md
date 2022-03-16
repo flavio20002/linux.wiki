@@ -70,18 +70,16 @@ paru -R epiphany cheese totem
 Base:
 
 ```bash
-paru -S timeshift \
+paru -S \
+    timeshift \
     gparted \
     onlyoffice-bin \
-    visual-studio-code-bin \
-    android-studio \
     keeweb-desktop-bin \
     foxitreader \
     evolution \
     mesa-utils \
     google-chrome \
     guvcview \
-    gitkraken \
     yt-dlp \
     geda-gaf \
     dialog \
@@ -93,13 +91,22 @@ paru -S timeshift \
 Multimedia:
 
 ```bash
-paru -S timeshift \
+paru -S \
     audacity \
     shotcut \
     rawtherapee \
     vlc \
     gimp \
     handbrake
+```
+
+Develop:
+
+```bash
+paru -S \
+    visual-studio-code-bin \
+    android-studio \
+    gitkraken
 ```
 
 # Configure Nvidia card:
