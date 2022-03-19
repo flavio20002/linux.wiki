@@ -86,6 +86,7 @@ paru -S \
     dropbox \
     baobab \
     grsync \
+    xdman
 ```
 
 Multimedia:
