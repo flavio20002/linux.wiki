@@ -185,6 +185,13 @@ sudo systemctl enable fstrim.timer
 
 ## Dropbox
 
+Prevent autoupdate:
+
+```bash
+rm -rf ~/.dropbox-dist
+install -dm0 ~/.dropbox-dist
+```
+
 Autostart
 
 ```bash
