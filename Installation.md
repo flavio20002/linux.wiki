@@ -129,11 +129,8 @@ glxinfo | grep "OpenGL renderer"
 Enable Nvidia:
 
 ```bash
-glxinfo | grep "OpenGL renderer"
-```
-
-
 DRI_PRIME=1 glxinfo | grep "OpenGL renderer"
+```
 
 ## Proprietary drivers
 
