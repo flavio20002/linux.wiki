@@ -93,7 +93,7 @@ Multimedia:
 
 ```bash
 paru -S \
-    audacity \
+    ocenaudio-bin \
     shotcut \
     rawtherapee \
     vlc \
@@ -259,14 +259,6 @@ chmod 600 ~/.ssh/id_rsa
 ```
 
 # Workarounds
-
-## Vlc
-
-```bash
-sudo nano /usr/share/applications/audacity.desktop
-```
-
-Add GDK_BACKEND=x11 in exec before audacity
 
 ## Torchlight
 
