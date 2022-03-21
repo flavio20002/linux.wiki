@@ -62,7 +62,12 @@ sudo localectl set-locale LANG=it_IT.UTF-8
 # Clean system
 
 ```bash
-paru -R epiphany cheese totem
+paru -R \
+    epiphany \
+    cheese \
+    totem \
+    gnome-software-packagekit-plugin \
+    gnome-software
 ```
 
 # Install packages
@@ -86,7 +91,9 @@ paru -S \
     dropbox \
     baobab \
     grsync \
-    xdman
+    xdman \
+    pamac-aur \
+    archlinux-appstream-data-pamac
 ```
 
 Multimedia:
