@@ -86,6 +86,7 @@ paru -S \
     google-chrome \
     guvcview \
     yt-dlp \
+    clipgrab \
     geda-gaf \
     dialog \
     dropbox \
