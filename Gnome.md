@@ -58,6 +58,8 @@ paru -S gnome-shell-extension-desktop-icons-ng \
         gnome-shell-extension-arc-menu
 ```
 
+* Open **Extensions** App and enable all the extensions
+
 # MacOs Theme
 
 * Launch the following commands:
@@ -87,7 +89,6 @@ gnome-tweaks
 ```
 
 * Under Appearance, change Application theme and Icons theme.
-* Under Window Titlebars, move placement to right and enable all the three buttons
 * Perform a logout and a login
 * Open **Extensions** App
 * Enable Dash to Dock
