@@ -132,14 +132,6 @@ See which card is active:
 glxinfo | grep "OpenGL renderer"
 ```
 
-## Open source drivers
-
-Enable Nvidia:
-
-```bash
-DRI_PRIME=1 glxinfo | grep "OpenGL renderer"
-```
-
 ## Proprietary drivers
 
 ```bash
