@@ -180,17 +180,6 @@ sudo rmmod btusb
 sudo modprobe btusb
 ```
 
-# Disable suspend on lid closed
-
-```bash
-sudo nano /etc/systemd/logind.conf
-```
-Add:
-
-```bash
-HandleLidSwitch=ignore
-```
-
 # Tools
 
 ## Configure Fstrim for SSD
@@ -297,4 +286,15 @@ Add:
 
 ```bash
 console-mode max
+```
+
+### Disable suspend on lid closed
+
+```bash
+sudo nano /etc/systemd/logind.conf
+```
+Add:
+
+```bash
+HandleLidSwitch=ignore
 ```
