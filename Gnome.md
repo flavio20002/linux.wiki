@@ -29,6 +29,27 @@ sudo cp ~/.config/monitors.xml /var/lib/gdm/.config/
 sudo chown gdm:gdm /var/lib/gdm/.config/monitors.xml
 ```
 
+# Extensions
+
+* Launch the following commands:
+
+```bash
+paru -S gnome-shell-extension-just-perfection-desktop-git \
+        gnome-shell-extension-appindicator
+```
+
+```bash
+gnome-tweaks
+```
+
+* Under Window Titlebars, move placement to right and enable all the three buttons
+* Perform a logout and a login
+* Open **Extensions** App
+* Enable Just Perfection
+  * Disable Search
+  * Change Startup Status to Desktop
+* Enable App Indicator
+
 # Windows Theme
 
 ```bash
@@ -42,9 +63,7 @@ paru -S gnome-shell-extension-desktop-icons-ng \
 
 ```bash
 paru -S gnome-shell-extension-dash-to-dock \
-        whitesur-icon-theme-git \
-        gnome-shell-extension-just-perfection-desktop-git \
-        gnome-shell-extension-appindicator
+        whitesur-icon-theme-git
 ```
 
 ```bash
@@ -70,14 +89,10 @@ gnome-tweaks
 * Under Window Titlebars, move placement to right and enable all the three buttons
 * Perform a logout and a login
 * Open **Extensions** App
-* Enable Just Perfection
-  * Disable Search
-  * Change Startup Status to Desktop
 * Enable Dash to Dock
   * Edit auto hide
   * Remove push to show and apply in full screen mode.
   * Move application button beginning
   * Icon Size 64
 * Enable User Themes (White-Sur)
-* Enable App Indicator
 
