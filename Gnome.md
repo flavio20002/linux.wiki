@@ -29,6 +29,13 @@ sudo cp ~/.config/monitors.xml /var/lib/gdm/.config/
 sudo chown gdm:gdm /var/lib/gdm/.config/monitors.xml
 ```
 
+# Windows Theme
+
+```bash
+paru -S gnome-shell-extension-desktop-icons-ng \
+        gnome-shell-extension-dash-to-panel
+```
+
 # MacOs Theme
 
 * Launch the following commands:
