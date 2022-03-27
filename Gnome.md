@@ -54,7 +54,8 @@ gnome-tweaks
 
 ```bash
 paru -S gnome-shell-extension-desktop-icons-ng \
-        gnome-shell-extension-dash-to-panel
+        gnome-shell-extension-dash-to-panel \
+        gnome-shell-extension-arc-menu
 ```
 
 # MacOs Theme
