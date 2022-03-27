@@ -2,17 +2,8 @@
 
 * Change touchpad scrolling behavior
 * Enable touchpad tap to click
-* Disable suspend on lid close from gnome-tweaks (General) and auto suspend
 * Disable activity overview hot corner from gnome-tweaks (Top Bar)
 * Disable updates in Gnome Software
-
-Disable suspending:
-
-
-```bash
-sudo -u gdm dbus-launch gsettings set org.gnome.settings-daemon.plugins.power sleep-inactive-ac-type 'nothing'
-sudo -u gdm dbus-launch gsettings set org.gnome.settings-daemon.plugins.power sleep-inactive-battery-type 'nothing'
-```
 
 Order Apps by name:
 
@@ -87,7 +78,6 @@ cd WhiteSur-gtk-theme
 sudo ./tweaks.sh -g -b my picture.png
 gnome-tweaks
 ```
-
 * Under Appearance, change Application theme and Icons theme.
 * Perform a logout and a login
 * Open **Extensions** App
