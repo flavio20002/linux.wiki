@@ -87,7 +87,6 @@ paru -S \
     guvcview \
     yt-dlp \
     clipgrab \
-    geda-gaf \
     dialog \
     dropbox \
     baobab \
