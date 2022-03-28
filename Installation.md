@@ -91,7 +91,6 @@ paru -S \
     dropbox \
     baobab \
     grsync \
-    xdman \
     pamac-aur \
     archlinux-appstream-data-pamac
 ```
