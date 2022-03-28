@@ -55,6 +55,8 @@ paru -S gnome-shell-extension-desktop-icons-ng \
 ```
 
 * Open **Extensions** App and enable all the extensions
+* Enable Dash to Panel
+  * Windows preview on hover 100ms and 150px
 
 # MacOs Theme
 
