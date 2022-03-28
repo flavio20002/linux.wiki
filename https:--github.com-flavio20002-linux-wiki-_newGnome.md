@@ -1,3 +1,7 @@
+# Restart Gnome
+
+ALT+F2 and type r
+
 # Settings
 
 * Change touchpad scrolling behavior
@@ -39,6 +43,7 @@ gnome-tweaks
 * Enable Just Perfection
   * Disable Search
   * Change Startup Status to Desktop
+  * Window Demands Attention Focus
 * Enable App Indicator
 
 # Windows Theme
