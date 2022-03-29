@@ -92,7 +92,8 @@ paru -S \
     baobab \
     grsync \
     pamac-aur \
-    archlinux-appstream-data-pamac
+    archlinux-appstream-data-pamac\
+    pdfarranger
 ```
 
 Multimedia:
