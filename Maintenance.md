@@ -36,6 +36,7 @@ Logs:
 
 ```bash
 journalctl -u bluetooth
+journalctl --since=today
 sudo dmesg | grep 'Bluetooth'
 ```
 
