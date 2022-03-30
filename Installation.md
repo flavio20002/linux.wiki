@@ -257,6 +257,10 @@ Create id_rsa in ~/.ssh
 chmod 600 ~/.ssh/id_rsa
 ```
 
+### Timeshift
+
+![image](https://user-images.githubusercontent.com/10809301/160802161-5707f0cc-2274-4a97-9b8e-29f8607a6dc9.png)
+
 # Workarounds
 
 ## Torchlight
@@ -289,3 +293,4 @@ Add:
 ```bash
 HandleLidSwitch=ignore
 ```
+
