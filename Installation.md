@@ -103,7 +103,7 @@ paru -S \
     ocenaudio-bin \
     shotcut \
     rawtherapee \
-    vlc \
+    celluloid \
     gimp \
     handbrake
 ```
