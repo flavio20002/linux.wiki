@@ -148,13 +148,26 @@ Switch to intel:
 ```bash
 sudo envycontrol --switch integrated
 ```
+# Printer:
+
+Install:
+
+```bash
+paru -S cups system-config-printer
+```
+
+Enable service:
+
+```bash
+sudo systemctl enable cups.socket --now
+```
 
 # Bluetoooth:
 
 Enable bluetooth service:
 
 ```bash
-sudo systemctl enable bluetooth.service
+sudo systemctl enable bluetooth.service --now
 ```
 
 Disable suspend on idle:
@@ -176,7 +189,7 @@ sudo modprobe btusb
 ## Configure Fstrim for SSD
 
 ```bash
-sudo systemctl enable fstrim.timer
+sudo systemctl enable fstrim.timer --now
 ```
 
 ## Dropbox
@@ -238,8 +251,7 @@ paru -S steam
 ```bash
 paru -S docker docker-compose
 sudo usermod -aG docker $(whoami)
-sudo systemctl start docker.service
-sudo systemctl enable docker.service
+sudo systemctl enable docker.service --now
 ```
 
 ## Flutter
