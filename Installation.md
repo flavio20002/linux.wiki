@@ -153,7 +153,7 @@ sudo envycontrol --switch integrated
 Install:
 
 ```bash
-paru -S cups system-config-printer
+paru -S cups system-config-printer epson-inkjet-printer-escpr
 ```
 
 Enable service:
