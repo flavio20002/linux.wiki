@@ -72,6 +72,13 @@ paru -R \
 
 # Install packages
 
+Decomment multilib repository and install:
+
+```bash
+sudo nano /etc/pacman.conf
+paru 
+```
+
 Base:
 
 ```bash
@@ -93,7 +100,9 @@ paru -S \
     grsync \
     pamac-aur \
     archlinux-appstream-data-pamac\
-    pdfarranger
+    pdfarranger \
+    ktuberling \
+    steam
 ```
 
 Multimedia:
@@ -235,15 +244,6 @@ pipenv install
 ```bash
 paru -S ventoy-bin
 /opt/ventoy/VentoyGUI.x86_64
-```
-
-## Steam
-Decomment multilib repository and install:
-
-```bash
-/etc/pacman.conf
-paru 
-paru -S steam
 ```
 
 ## Docker
