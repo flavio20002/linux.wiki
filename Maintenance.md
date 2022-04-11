@@ -40,6 +40,11 @@ journalctl --since=today
 sudo dmesg | grep 'Bluetooth'
 ```
 
+Copy all files:
+
+```bash
+find folder0 -type f -exec cp {} targetfolder \;
+```
 Screenshots:
 
 * print (full screen)
