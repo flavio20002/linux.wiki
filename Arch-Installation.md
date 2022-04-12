@@ -50,7 +50,7 @@ cd paru
 makepkg -si
 ```
 
-# Generate Locale
+# Generate Locale (Only Gnome)
 
 ```bash
 locale
@@ -59,7 +59,7 @@ sudo locale-gen
 sudo localectl set-locale LANG=it_IT.UTF-8
 ```
 
-# Clean system
+# Clean system (Only Gnome)
 
 ```bash
 paru -R \
@@ -143,8 +143,7 @@ glxinfo | grep "OpenGL renderer"
 ## Proprietary drivers
 
 ```bash
-paru -S linux-headers nvidia-470xx-dkms
-paru -S envycontrol
+paru -S linux-headers nvidia-470xx-dkms envycontrol
 ```
 Switch to nvidia:
 
