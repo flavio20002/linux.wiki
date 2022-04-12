@@ -168,6 +168,8 @@ Switch to nvidia:
 optimus-manager --switch nvidia
 ```
 
+To use nvidia card, you must select X11 in SDDM screen
+
 Switch to intel:
 
 ```bash
