@@ -1,5 +1,5 @@
 Welcome to my Linux Wiki!
 
-* [Installation](Installation)
-* [Gnome](Gnome)
-* [Maintenance](Maintenance)
+* [Arch-Installation](Arch-Installation)
+* [Arch-Gnome](Arch-Gnome)
+* [Arch-Maintenance](Arch-Maintenance)
