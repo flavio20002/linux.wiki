@@ -22,6 +22,8 @@ flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flat
 flatpak install flathub org.audacityteam.Audacity
 flatpak install flathub org.gimp.GIMP
 flatpak install flathub org.onlyoffice.desktopeditors
+flatpak install flathub com.dropbox.Client
+flatpak install flathub com.github.unrud.VideoDownloader
 ```
 
 # Install packages
@@ -34,17 +36,8 @@ Base:
 
 ```bash
 paru -S \
-    timeshift \
     gparted \
-    onlyoffice-bin \
-    keeweb-desktop-bin \
     foxitreader \
-    evolution \
-    mesa-utils \
-    google-chrome \
-    guvcview \
-    yt-dlp \
-    clipgrab \
     dialog \
     dropbox \
     baobab \
