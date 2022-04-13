@@ -29,7 +29,10 @@ flatpak install flathub com.github.unrud.VideoDownloader
 # Install packages
 
 ```bash
-sudo dnf install google-chrome timeshift
+sudo dnf install \ 
+    google-chrome \
+    timeshift \
+    gnome-shell-extension-appindicator
 ```
 
 Base:
