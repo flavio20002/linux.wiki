@@ -27,6 +27,11 @@ flatpak install flathub com.github.unrud.VideoDownloader
 flatpak install flathub org.kde.ktuberling
 flatpak install flathub com.github.jeromerobert.pdfarranger
 flatpak install flathub org.kde.okular
+flatpak install flathub org.shotcut.Shotcut
+flatpak install flathub com.rawtherapee.RawTherapee
+flatpak install flathub org.videolan.VLC
+flatpak install flathub io.github.celluloid_player.Celluloid
+flatpak install flathub fr.handbrake.ghb
 ```
 
 # Install packages
@@ -41,17 +46,7 @@ sudo dnf install \
     gparted
 ```
 
-Multimedia:
 
-```bash
-paru -S \
-    ocenaudio-bin \
-    shotcut \
-    rawtherapee \
-    celluloid \
-    gimp \
-    handbrake
-```
 
 Develop:
 
