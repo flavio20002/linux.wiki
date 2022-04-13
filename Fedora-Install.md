@@ -35,7 +35,6 @@ flatpak install flathub org.kde.okular
 sudo dnf install \ 
     google-chrome \
     timeshift \
-    gnome-shell-extension-appindicator \
     gnome-extensions-app \
     grsync \
     dialog \
