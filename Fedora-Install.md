@@ -32,6 +32,7 @@ flatpak install flathub com.rawtherapee.RawTherapee
 flatpak install flathub org.videolan.VLC
 flatpak install flathub io.github.celluloid_player.Celluloid
 flatpak install flathub fr.handbrake.ghb
+flatpak install flathub com.visualstudio.code
 ```
 
 # Install packages
@@ -44,17 +45,6 @@ sudo dnf install \
     grsync \
     dialog \
     gparted
-```
-
-
-
-Develop:
-
-```bash
-paru -S \
-    visual-studio-code-bin \
-    android-studio \
-    gitkraken
 ```
 
 # Configure Nvidia card:
@@ -122,12 +112,6 @@ sudo systemctl enable cups.socket --now
 
 # Bluetoooth:
 
-Enable bluetooth service:
-
-```bash
-sudo systemctl enable bluetooth.service --now
-```
-
 Disable suspend on idle:
 
 ```bash
@@ -144,12 +128,6 @@ sudo modprobe btusb
 
 # Tools
 
-## Configure Fstrim for SSD
-
-```bash
-sudo systemctl enable fstrim.timer --now
-```
-
 ## Dropbox
 
 Prevent autoupdate:
@@ -164,8 +142,7 @@ install -dm0 ~/.dropbox-dist
 Run:
 
 ```bash
-paru -S nvm
-echo "source /usr/share/nvm/init-nvm.sh" >> ~/.bashrc
+curl https://raw.githubusercontent.com/creationix/nvm/master/install.sh | bash   
 ```
 
 Restart shell and run:
@@ -177,7 +154,7 @@ nvm install --lts
 ## Python
 
 ```bash
-paru -S python-pip
+sudo dnf install python3-pip
 ```
 
 Use pipenv:
@@ -198,16 +175,16 @@ paru -S ventoy-bin
 ## Docker
 
 ```bash
-paru -S docker docker-compose
+sudo dnf install docker docker-compose
 sudo usermod -aG docker $(whoami)
 sudo systemctl enable docker.service --now
+docker run --rm hello-world #Test
 ```
 
 ## Flutter
 
 ```bash
-paru -S flutter cmake ninja clang
-sudo chown -R $USER /opt/flutter
+paru -S cmake ninja clang
 flutter config --enable-linux-desktop
 ```
 
