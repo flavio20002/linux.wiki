@@ -109,22 +109,6 @@ Enable service:
 sudo systemctl enable cups.socket --now
 ```
 
-# Bluetoooth:
-
-Disable suspend on idle:
-
-```bash
-sudo sed -i '/^load-module module-suspend-on-idle$/s/^/#/' /etc/pulse/default.pa
-cat /etc/pulse/default.pa | grep suspend-on-idle
-```
-
-Restart bluetooth:
-
-```bash
-sudo rmmod btusb
-sudo modprobe btusb
-```
-
 # Tools
 
 ## Dropbox
