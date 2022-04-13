@@ -60,41 +60,6 @@ See which card is active:
 glxinfo | grep "OpenGL renderer"
 ```
 
-## Proprietary drivers (Only Gnome)
-
-```bash
-paru -S linux-headers nvidia-470xx-dkms envycontrol
-```
-Switch to nvidia:
-
-```bash
-sudo envycontrol --switch nvidia
-```
-
-Switch to intel:
-
-```bash
-sudo envycontrol --switch integrated
-```
-
-## Proprietary drivers (Only Kde)
-
-```bash
-paru -S linux-headers nvidia-470xx-dkms optimus-manager
-```
-Switch to nvidia:
-
-```bash
-optimus-manager --switch nvidia
-```
-
-To use nvidia card, you must select X11 in SDDM screen
-
-Switch to intel:
-
-```bash
-optimus-manager --switch integrated
-```
 # Printer:
 
 Install:
