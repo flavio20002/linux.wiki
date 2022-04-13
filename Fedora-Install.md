@@ -192,18 +192,6 @@ Right click and add in launch options:
 LD_PRELOAD=/usr/lib/libfreetype.so.6 %command%
 ```
 
-## System D Bootloader resolution
-
-```bash
-sudo nano /boot/loader/loader.conf
-```
-
-Add:
-
-```bash
-console-mode max
-```
-
 ### Disable suspend on lid closed
 
 ```bash
