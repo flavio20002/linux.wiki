@@ -10,7 +10,6 @@ sudo ln -s /var/lib/snapd/snap /snap
 # Install Snap Apps:
 
 ```bash
-snap install snap-store
 snap install flutter --classic
 snap install android-studio --classic
 ```
