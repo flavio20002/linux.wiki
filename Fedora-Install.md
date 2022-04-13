@@ -32,7 +32,10 @@ flatpak install flathub com.github.unrud.VideoDownloader
 sudo dnf install \ 
     google-chrome \
     timeshift \
-    gnome-shell-extension-appindicator
+    gnome-shell-extension-appindicator \
+    gnome-extensions-app \
+    grsync \
+    dialog
 ```
 
 Base:
@@ -42,11 +45,6 @@ paru -S \
     gparted \
     foxitreader \
     dialog \
-    dropbox \
-    baobab \
-    grsync \
-    pamac-aur \
-    archlinux-appstream-data-pamac\
     pdfarranger \
     ktuberling \
     steam
