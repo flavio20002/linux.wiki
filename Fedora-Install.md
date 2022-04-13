@@ -24,6 +24,9 @@ flatpak install flathub org.gimp.GIMP
 flatpak install flathub org.onlyoffice.desktopeditors
 flatpak install flathub com.dropbox.Client
 flatpak install flathub com.github.unrud.VideoDownloader
+flatpak install flathub org.kde.ktuberling
+flatpak install flathub com.github.jeromerobert.pdfarranger
+flatpak install flathub org.kde.okular
 ```
 
 # Install packages
@@ -35,19 +38,8 @@ sudo dnf install \
     gnome-shell-extension-appindicator \
     gnome-extensions-app \
     grsync \
-    dialog
-```
-
-Base:
-
-```bash
-paru -S \
-    gparted \
-    foxitreader \
     dialog \
-    pdfarranger \
-    ktuberling \
-    steam
+    gparted
 ```
 
 Multimedia:
