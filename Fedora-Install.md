@@ -136,12 +136,7 @@ Downlod from https://docs.flutter.dev/get-started/install/linux and decompress i
 tar xf flutter_linux_2.10.4-stable.tar.xz
 mv flutter ~/
 echo "export PATH="\$PATH:~/flutter/bin"" >> ~/.bashrc
-```
-
-Install packages:
-
-```bash
-paru -S cmake ninja clang
+sudo dnf install cmake ninja-build clang
 flutter config --enable-linux-desktop
 ```
 
