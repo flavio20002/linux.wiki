@@ -17,20 +17,21 @@ snap install android-studio --classic
 
 ```bash
 flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
-flatpak install flathub org.audacityteam.Audacity
-flatpak install flathub org.gimp.GIMP
-flatpak install flathub org.onlyoffice.desktopeditors
-flatpak install flathub com.dropbox.Client
-flatpak install flathub com.github.unrud.VideoDownloader
-flatpak install flathub org.kde.ktuberling
-flatpak install flathub com.github.jeromerobert.pdfarranger
-flatpak install flathub org.kde.okular
-flatpak install flathub org.shotcut.Shotcut
-flatpak install flathub com.rawtherapee.RawTherapee
-flatpak install flathub org.videolan.VLC
-flatpak install flathub io.github.celluloid_player.Celluloid
-flatpak install flathub fr.handbrake.ghb
-flatpak install flathub com.visualstudio.code
+flatpak install flathub \ 
+    org.audacityteam.Audacity \
+    org.gimp.GIMP \
+    org.onlyoffice.desktopeditors \
+    com.dropbox.Client \
+    com.github.unrud.VideoDownloader \
+    org.kde.ktuberling \
+    com.github.jeromerobert.pdfarranger \
+    flathub org.kde.okular \
+    org.shotcut.Shotcut \
+    com.rawtherapee.RawTherapee \
+    org.videolan.VLC \
+    io.github.celluloid_player.Celluloid \
+    fr.handbrake.ghb \
+    com.visualstudio.code
 ```
 
 # Install packages
@@ -38,6 +39,7 @@ flatpak install flathub com.visualstudio.code
 ```bash
 sudo dnf install \ 
     google-chrome \
+    gnome-tweaks \
     timeshift \
     gnome-extensions-app \
     grsync \
