@@ -153,24 +153,3 @@ chmod 600 ~/.ssh/id_rsa
 
 ![image](https://user-images.githubusercontent.com/10809301/160802161-5707f0cc-2274-4a97-9b8e-29f8607a6dc9.png)
 
-# Workarounds
-
-## Torchlight
-
-Right click and add in launch options:
-
-```bash
-LD_PRELOAD=/usr/lib/libfreetype.so.6 %command%
-```
-
-### Disable suspend on lid closed
-
-```bash
-sudo nano /etc/systemd/logind.conf
-```
-Add:
-
-```bash
-HandleLidSwitch=ignore
-```
-
