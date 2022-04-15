@@ -37,7 +37,7 @@ flatpak install -y flathub \
 # Install packages
 
 ```bash
-sudo dnf install \ 
+sudo dnf install -y \
     google-chrome \
     gnome-tweaks \
     timeshift \
