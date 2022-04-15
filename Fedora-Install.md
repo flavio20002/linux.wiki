@@ -44,7 +44,8 @@ sudo dnf install -y \
     gnome-extensions-app \
     grsync \
     dialog \
-    gparted
+    gparted \
+    fond0
 ```
 
 # Configure Nvidia card:
