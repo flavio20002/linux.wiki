@@ -1,0 +1,27 @@
+# Settings
+
+* Change touchpad scrolling behavior
+* Enable touchpad tap to click
+* Disable activity overview hot corner from gnome-tweaks (Top Bar)
+* Disable updates in Gnome Software
+
+
+# Extensions
+
+* https://extensions.gnome.org/extension/3843/just-perfection/
+* https://extensions.gnome.org/extension/615/appindicator-support/
+* https://extensions.gnome.org/extension/2087/desktop-icons-ng-ding/
+* https://extensions.gnome.org/extension/1160/dash-to-panel/
+* https://extensions.gnome.org/extension/3628/arcmenu/
+
+```bash
+gnome-tweaks
+```
+
+* Under Window Titlebars, move placement to right and enable all the three buttons
+* Open **Extensions** App
+* Just Perfection
+  * Change Startup Status to Desktop
+  * Window Demands Attention Focus
+
+
