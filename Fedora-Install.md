@@ -138,7 +138,7 @@ Flutter Linux:
 
 ```bash
 flutter config --enable-linux-desktop
-sudo dnf install cmake ninja-build clang
+sudo dnf install cmake ninja-build clang gtk3-devel
 flutter run -d linux
 flutter build linux
 ```
