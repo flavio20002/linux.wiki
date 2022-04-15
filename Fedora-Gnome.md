@@ -16,6 +16,7 @@
 
 ```bash
 gnome-tweaks
+dconf reset -f /org/gnome/shell/extensions/dash-to-panel/
 ```
 
 * Under Window Titlebars, move placement to right and enable all the three buttons
