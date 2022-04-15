@@ -31,7 +31,8 @@ flatpak install -y flathub \
     org.videolan.VLC \
     io.github.celluloid_player.Celluloid \
     fr.handbrake.ghb \
-    com.visualstudio.code
+    com.visualstudio.code \
+    com.google.AndroidStudio
 ```
 
 # Install packages
