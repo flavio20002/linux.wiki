@@ -1,18 +1,5 @@
 This guide helps to install Fedora:
 
-# Install Snap:
-
-```bash
-sudo dnf install snapd
-sudo ln -s /var/lib/snapd/snap /snap
-```
-
-# Install Snap Apps:
-
-```bash
-snap install android-studio --classic
-```
-
 # Install FlatPak apps:
 
 ```bash
@@ -139,7 +126,6 @@ Downlod from https://docs.flutter.dev/get-started/install/linux and decompress i
 tar xf flutter_linux_2.10.4-stable.tar.xz
 mv flutter ~/
 echo "export PATH="\$PATH:~/flutter/bin"" >> ~/.bashrc
-sudo dnf install cmake ninja-build clang
 ```
 Flutter Web:
 
@@ -152,6 +138,7 @@ Flutter Linux:
 
 ```bash
 flutter config --enable-linux-desktop
+sudo dnf install cmake ninja-build clang
 flutter run -d linux
 flutter build linux
 ```
