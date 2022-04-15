@@ -139,7 +139,20 @@ tar xf flutter_linux_2.10.4-stable.tar.xz
 mv flutter ~/
 echo "export PATH="\$PATH:~/flutter/bin"" >> ~/.bashrc
 sudo dnf install cmake ninja-build clang
+```
+Flutter Web:
+
+```bash
+flutter run -d chrome
+flutter build web
+```
+
+Flutter Linux:
+
+```bash
 flutter config --enable-linux-desktop
+flutter run -d linux
+flutter build linux
 ```
 
 ## SSH
