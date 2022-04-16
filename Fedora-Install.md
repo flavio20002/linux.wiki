@@ -33,7 +33,8 @@ sudo dnf install -y \
     grsync \
     dialog \
     gparted \
-    fond0
+    fond0 \
+    sqlitebrowser
 ```
 
 # Configure Nvidia card:
