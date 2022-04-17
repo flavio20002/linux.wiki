@@ -26,10 +26,10 @@ dconf reset -f /org/gnome/shell/extensions/dash-to-panel/
   * Window Demands Attention Focus
 
 
-## Change Wallpaper
+## Change GDM Wallpaper
 
 ```bash
-dnf copr enable zirix/gdm-wallpaper 
-dnf install gdm-wallpaper
-set-gdm-wallpaper /path/to/image.png
+sudo dnf copr enable zirix/gdm-wallpaper 
+sudo dnf install gdm-wallpaper
+sudo set-gdm-wallpaper /path/to/image.png
 ```
