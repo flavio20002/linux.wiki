@@ -1,23 +1,20 @@
 This guide helps to install Fedora:
 
+# Enable Rpm Fusion
+
+```bash
+sudo dnf install https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm
+```
+# Install Rpm
+
+* https://blog.eldernode.com/install-onlyoffice-on-fedora-33/
+* https://keystore-explorer.org/downloads.html
+
 # Install FlatPak apps:
 
 ```bash
 flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
 flatpak install -y flathub \
-    org.audacityteam.Audacity \
-    org.gimp.GIMP \
-    org.onlyoffice.desktopeditors \
-    com.dropbox.Client \
-    com.github.unrud.VideoDownloader \
-    org.kde.ktuberling \
-    com.github.jeromerobert.pdfarranger \
-    flathub org.kde.okular \
-    org.shotcut.Shotcut \
-    com.rawtherapee.RawTherapee \
-    org.videolan.VLC \
-    io.github.celluloid_player.Celluloid \
-    fr.handbrake.ghb \
     com.visualstudio.code \
     com.google.AndroidStudio
 ```
@@ -34,7 +31,19 @@ sudo dnf install -y \
     dialog \
     gparted \
     fond0 \
-    sqlitebrowser
+    sqlitebrowser \
+    audacity \
+    gimp \
+    video-downloader \
+    ktuberling \
+    okular \
+    handbrake \
+    vlc \
+    rawtherapee \
+    shotcut \
+    celluloid \
+    pdfarranger \
+    dropbox
 ```
 
 # Configure Nvidia card:
