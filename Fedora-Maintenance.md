@@ -1,1 +1,1 @@
-dnf upgrade --refresh
+sudo dnf upgrade --refresh
