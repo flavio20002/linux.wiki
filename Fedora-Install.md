@@ -5,13 +5,13 @@ This guide helps to install Fedora:
 ```bash
 sudo dnf install https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-release-$(rpm -E %fedora).noarch.rpm https://mirrors.rpmfusion.org/nonfree/fedora/rpmfusion-nonfree-release-$(rpm -E %fedora).noarch.rpm
 ```
-# Install Rpm or software
+# Install App Image
 
+* https://github.com/TheAssassin/AppImageLauncher/releases
 * https://blog.eldernode.com/install-onlyoffice-on-fedora-33/
 * https://keystore-explorer.org/downloads.html
 * https://github.com/keeweb/keeweb/releases/tag/v1.18.7
 * https://developer.android.com/studio
-* https://github.com/TheAssassin/AppImageLauncher/releases
 * https://www.intesigroup.com/it/validdesk-it
 
 # Install Visual Studio Code
