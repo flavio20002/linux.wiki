@@ -27,8 +27,6 @@ sudo dnf install code
 
 ```bash
 flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
-flatpak install -y flathub \
-    com.google.AndroidStudio
 ```
 
 # Install packages
