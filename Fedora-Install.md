@@ -8,7 +8,7 @@ sudo dnf install https://mirrors.rpmfusion.org/free/fedora/rpmfusion-free-releas
 # Install App Image
 
 * https://github.com/TheAssassin/AppImageLauncher/releases
-* https://blog.eldernode.com/install-onlyoffice-on-fedora-33/
+* https://www.onlyoffice.com/download-desktop.aspx
 * https://keystore-explorer.org/downloads.html
 * https://github.com/keeweb/keeweb/releases/tag/v1.18.7
 * https://developer.android.com/studio
