@@ -53,7 +53,8 @@ sudo dnf install -y \
     shotcut \
     celluloid \
     pdfarranger \
-    dropbox
+    dropbox \
+    steam
 ```
 
 # Configure Nvidia card:
