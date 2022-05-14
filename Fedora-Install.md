@@ -54,7 +54,8 @@ sudo dnf install -y \
     celluloid \
     pdfarranger \
     dropbox \
-    steam
+    steam 
+    rpi-imager
 ```
 
 # Configure Nvidia card:
