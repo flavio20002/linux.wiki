@@ -55,7 +55,8 @@ sudo dnf install -y \
     pdfarranger \
     dropbox \
     steam 
-    rpi-imager
+    rpi-imager \
+    playonlinux
 ```
 
 # Configure Nvidia card:
