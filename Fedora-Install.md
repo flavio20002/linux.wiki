@@ -191,3 +191,12 @@ sudo nano /etc/bluetooth/main.conf
 ControllerMode = bredr
 sudo systemctl restart bluetooth
 ```
+
+## BLuetooth
+
+To force restart:
+
+```bash
+sudo rmmod btusb
+sudo modprobe btusb
+```
