@@ -184,3 +184,10 @@ chmod 600 ~/.ssh/id_rsa
 
 ![image](https://user-images.githubusercontent.com/10809301/160802161-5707f0cc-2274-4a97-9b8e-29f8607a6dc9.png)
 
+## Airpods
+
+```bash
+sudo nano /etc/bluetooth/main.conf
+ControllerMode = bredr
+sudo systemctl restart bluetooth
+```
