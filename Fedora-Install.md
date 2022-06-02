@@ -192,7 +192,7 @@ ControllerMode = bredr
 sudo systemctl restart bluetooth
 ```
 
-## BLuetooth
+## Bluetooth
 
 To force restart:
 
