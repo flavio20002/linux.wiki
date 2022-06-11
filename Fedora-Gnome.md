@@ -5,6 +5,12 @@
 * Disable activity overview hot corner from gnome-tweaks (Top Bar)
 * Disable updates in Gnome Software
 
+Evince zoom:
+
+```bash
+gsettings set org.gnome.Evince page-cache-size 2014
+```
+
 
 # Extensions
 
