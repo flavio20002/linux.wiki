@@ -64,7 +64,9 @@ sudo dnf install -y \
     pdfarranger \
     dropbox \
     steam 
-    rpi-imager 
+    rpi-imager \
+    ocrmypdf \
+    ImageMagick
 ```
 
 # Configure Nvidia card:
