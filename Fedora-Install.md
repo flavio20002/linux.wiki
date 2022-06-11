@@ -35,6 +35,7 @@ sudo dnf install sublime-text
 
 ```bash
 flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo
+flatpak install flathub org.fritzing.Fritzing
 ```
 
 # Install packages
