@@ -11,3 +11,9 @@ Check printer discovery service:
 `
 systemctl status avahi-daemon
 `
+
+# Arduino
+
+`
+sudo usermod -a -G uucp flavio
+`
