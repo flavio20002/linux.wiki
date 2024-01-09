@@ -16,4 +16,10 @@ systemctl status avahi-daemon
 
 `
 sudo usermod -a -G uucp flavio
+
+# Dropbox
+
+`
+sudo usermod -a -G vboxusers $USER
+reboot
 `
