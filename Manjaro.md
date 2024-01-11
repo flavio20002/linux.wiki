@@ -23,3 +23,10 @@ sudo usermod -a -G uucp flavio
 sudo usermod -a -G vboxusers $USER
 reboot
 `
+
+#Dell Battery
+
+`
+sudo /opt/dell/dcc/cctk --primarybatterycfg=Standard
+sudo /opt/dell/dcc/cctk --primarybatterycfg=Custom:80-85
+`
