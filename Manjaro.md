@@ -30,3 +30,12 @@ reboot
 sudo /opt/dell/dcc/cctk --primarybatterycfg=Standard
 sudo /opt/dell/dcc/cctk --primarybatterycfg=Custom:80-85
 `
+
+#Rclone
+
+`
+rclone config
+systemctl --user enable rclone@GoogleDrive
+systemctl --user start rclone@GoogleDrive
+`
+
