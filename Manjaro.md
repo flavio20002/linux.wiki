@@ -1,3 +1,15 @@
+# Virtualbox
+
+`
+mhwd-kernel -li
+Currently running: 5.4.0-1-MANJARO (linux54)
+sudo pacman -Syu virtualbox linux54-virtualbox-host-modules
+sudo vboxreload
+
+pamac search virtualbox-ext-oracle
+pamac build virtualbox-ext-<your-decision>
+`
+
 # Printer
 
 Enable printer discovery:
