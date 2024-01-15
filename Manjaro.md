@@ -39,3 +39,22 @@ systemctl --user enable rclone@GoogleDrive
 systemctl --user start rclone@GoogleDrive
 `
 
+# Software list
+
+- OBS Studio
+- QtPass
+- Visual Studio Code
+- Authenticator
+- Oracle VM Virtualbox
+- Gittyup
+- Mybsmart
+- Booktabz
+- Kgpg
+- Da vinci Resolve
+- Flutter
+- Gimp
+- Inkscape
+- Google Chrome
+- Audacity
+- VLC
+
