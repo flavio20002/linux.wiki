@@ -69,4 +69,8 @@ systemctl --user start rclone@GoogleDrive
 - Google Chrome
 - Audacity
 - VLC
+- Zathura
+- Adobe reader
+- Only Office
+- Arduino IDE
 
