@@ -1,14 +1,13 @@
 # Virtualbox
 
-`
+```
 mhwd-kernel -li
 Currently running: 5.4.0-1-MANJARO (linux54)
 sudo pacman -Syu virtualbox linux54-virtualbox-host-modules
 sudo vboxreload
-
 pamac search virtualbox-ext-oracle
 pamac build virtualbox-ext-<your-decision>
-`
+```
 
 # Printer
 
@@ -31,10 +30,10 @@ sudo usermod -a -G uucp flavio
 
 # Dropbox
 
-`
+```
 sudo usermod -a -G vboxusers $USER
 reboot
-`
+```
 
 #Dell Battery
 
