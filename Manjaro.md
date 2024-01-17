@@ -9,6 +9,12 @@ pamac search virtualbox-ext-oracle
 pamac build virtualbox-ext-<your-decision>
 ```
 
+
+```
+sudo usermod -a -G vboxusers $USER
+reboot
+```
+
 # Printer
 
 Enable printer discovery:
@@ -25,30 +31,25 @@ systemctl status avahi-daemon
 
 # Arduino
 
-`
+```
 sudo usermod -a -G uucp flavio
-
-# Dropbox
-
-```
-sudo usermod -a -G vboxusers $USER
-reboot
 ```
 
-#Dell Battery
 
-`
+# Dell Battery
+
+```
 sudo /opt/dell/dcc/cctk --primarybatterycfg=Standard
 sudo /opt/dell/dcc/cctk --primarybatterycfg=Custom:80-85
-`
+```
 
-#Rclone
+# Rclone
 
-`
+```
 rclone config
 systemctl --user enable rclone@GoogleDrive
 systemctl --user start rclone@GoogleDrive
-`
+```
 
 # Software list
 
@@ -59,7 +60,7 @@ systemctl --user start rclone@GoogleDrive
 - Oracle VM Virtualbox
 - Gittyup
 - Mybsmart
-- Booktabz
+- Booktab
 - Kgpg
 - Da vinci Resolve
 - Flutter
