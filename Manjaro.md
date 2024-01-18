@@ -15,6 +15,8 @@ sudo usermod -a -G vboxusers $USER
 reboot
 ```
 
+Disattiva acquisizione automatica della tastiera.
+
 # Printer
 
 Enable printer discovery:
