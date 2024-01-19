@@ -49,8 +49,7 @@ sudo /opt/dell/dcc/cctk --primarybatterycfg=Custom:80-85
 
 ```
 rclone config
-systemctl --user enable rclone@GoogleDrive
-systemctl --user start rclone@GoogleDrive
+rclone sync GoogleDrive: ~/GoogleDrive
 ```
 
 # Software list
@@ -75,4 +74,5 @@ systemctl --user start rclone@GoogleDrive
 - Adobe reader
 - Only Office
 - Arduino IDE
+- rclone
 
