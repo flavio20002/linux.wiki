@@ -41,6 +41,7 @@ sudo usermod -a -G uucp flavio
 # Dell Battery
 
 ```
+pamac install dell-command-configure
 sudo /opt/dell/dcc/cctk --primarybatterycfg=Standard
 sudo /opt/dell/dcc/cctk --primarybatterycfg=Custom:80-85
 ```
