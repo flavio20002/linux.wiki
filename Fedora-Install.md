@@ -31,6 +31,14 @@ sudo dnf config-manager --add-repo https://download.sublimetext.com/rpm/stable/x
 sudo dnf install sublime-text
 ```
 
+
+# Install btrfs-assistant
+
+```bash
+sudo dnf install btrfs-assistant
+```
+
+
 # Install FlatPak apps:
 
 ```bash
