@@ -49,8 +49,11 @@ sudo /opt/dell/dcc/cctk --primarybatterycfg=Custom:80-85
 # Rclone
 
 ```
-rclone config
+rclone config 
+# Client id: 213539683751-d27vkvpfemb7g0btpc60u3b6gerqjnau.apps.googleusercontent.com
+# Client secret: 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
 rclone sync GoogleDrive: ~/GoogleDrive
+
 ```
 
 # Software list
